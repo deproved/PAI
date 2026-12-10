@@ -1,0 +1,57 @@
+
+#container{
+    display: grid;
+    grid-template-columns: 25% 50% 25%;
+    grid-template-areas: "header header header"
+    "nav section aside"
+    "footer footer footer";
+
+}
+#container2{
+    grid-area: section;
+    padding: 20px;
+    background-color: gray;
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-areas: "header2"
+    "article"
+    "footer2";   
+}
+#header1{
+    height: 200px;
+    background-color: red;
+    grid-area: header;
+}
+#header2{
+    height: 40%;
+    background-color: lightgray;
+    grid-area: header2;
+}
+#footer1{
+    height: 200px;
+    background-color: orange;
+    grid-area: footer;
+}
+#footer2{
+    height: 10%;
+    background-color: lightgray;
+    grid-area: footer2;
+
+}
+nav{
+    height: 400px;
+    background-color: violet;
+    grid-area: nav;
+}
+article{
+    height:90%;
+    background-color: lightgrey;
+    grid-area: article;
+
+}
+aside{
+    height: 400px;
+    background-color: green;
+    grid-area: aside;
+
+}
