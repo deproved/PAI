@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgb(250, 215, 215);
+    height: 50px;
+    width: 100%;
+}
+
+footer {
+    background-color: rgb(176, 147, 255);
+    height: 50px;
+    width: 100%;
+}
+
+.container {
+    display: grid;
+    height: 500px;
+    grid-template: "left right" 100%
+    / 50% 50%
+}
+
+#left-bar {
+    height: 100%;
+    background-color: brown;
+    color: white;
+}
+
+#right-bar {
+    height: 100%;
+    background-color: yellowgreen;
+    color: white;
+}
